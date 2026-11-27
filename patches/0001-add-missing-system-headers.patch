@@ -1,0 +1,41 @@
+--- a/libxfs/xfs_ialloc.c
++++ b/libxfs/xfs_ialloc.c
+@@ -17,6 +17,7 @@
+  */
+ 
+ #include <xfs.h>
++#include <sys/stat.h>
+ 
+ /*
+  * Internal functions.
+--- a/libdisk/xvm.c
++++ b/libdisk/xvm.c
+@@ -21,6 +21,7 @@
+ #include <stdlib.h>
+ #include <unistd.h>
+ #include <sys/stat.h>
++#include <sys/sysmacros.h>
+ #include <sys/ioctl.h>
+ #include <disk/volume.h>
+ #include "xvm.h"
+--- a/quota/quot.c
++++ b/quota/quot.c
+@@ -17,6 +17,7 @@
+  */
+ 
+ #include <xfs/command.h>
++#include <sys/stat.h>
+ #include <ctype.h>
+ #include <pwd.h>
+ #include <grp.h>
+--- a/rtcp/xfs_rtcp.c
++++ b/rtcp/xfs_rtcp.c
+@@ -17,6 +17,8 @@
+  */
+ 
+ #include <libxfs.h>
++#include <sys/stat.h>
++#include <sys/types.h>
+ 
+ int rtcp(char *, char *, int);
+ int xfsrtextsize(char *path);
